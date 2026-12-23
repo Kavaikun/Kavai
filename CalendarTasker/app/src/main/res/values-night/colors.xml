@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cal_bg">#121212</color>
+    <color name="cal_card_bg">#1E1E24</color>
+    <color name="cal_text_primary">#ECEFF4</color>
+    <color name="cal_text_secondary">#A8B0BC</color>
+    <color name="cal_accent">#7986CB</color>
+    <color name="cal_selected_text">#FFFFFF</color>
+    <color name="cal_dot_task">#7986CB</color>
+    <color name="cal_dot_work">#66BB6A</color>
+    <color name="cal_divider">#2C2C36</color>
+    <color name="priority_high">#EF5350</color>
+    <color name="priority_medium">#FFA726</color>
+    <color name="priority_low">#66BB6A</color>
+    <color name="danger">#EF5350</color>
+</resources>

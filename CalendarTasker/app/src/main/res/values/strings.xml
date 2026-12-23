@@ -1,0 +1,52 @@
+<resources>
+    <string name="app_name">Календарь задач</string>
+    <string name="add_task">Добавить задачу</string>
+    <string name="taskname">Название задачи</string>
+    <string name="date">Дата</string>
+
+    <string name="title_new_task">Новая задача</string>
+    <string name="title_edit_task">Редактировать задачу</string>
+    <string name="title_task_details">Задача</string>
+    <string name="hint_task_title">Название задачи</string>
+    <string name="hint_task_description">Описание (необязательно)</string>
+    <string name="label_date">Дата</string>
+    <string name="label_start">Время начала</string>
+    <string name="label_end">Время окончания</string>
+    <string name="switch_end_time">Указать время окончания</string>
+    <string name="label_reminder">Напоминание</string>
+    <string name="hint_remind_minutes">За сколько минут до начала</string>
+    <string name="switch_alarm_mode">Режим будильника</string>
+    <string name="alarm_hint">Выкл. — всплывающее уведомление. Вкл. — громкий звук будильника и экран на весь экран.</string>
+    <string name="alarm_permission_hint">На Android 14+ для полноэкранного будильника нужно разрешение. Нажмите, чтобы открыть настройки.</string>
+    <string name="label_category">Категория</string>
+    <string name="label_priority">Приоритет</string>
+    <string name="save">Сохранить</string>
+    <string name="delete">Удалить</string>
+    <string name="edit">Редактировать</string>
+    <string name="category_personal">Личное</string>
+    <string name="category_study">Учёба</string>
+    <string name="category_work">Работа</string>
+    <string name="category_health">Здоровье</string>
+    <string name="category_shopping">Покупки</string>
+    <string name="category_other">Другое</string>
+    <string name="priority_low">Низкий</string>
+    <string name="priority_medium">Средний</string>
+    <string name="priority_high">Высокий</string>
+
+    <string name="title_schedules">Графики работы</string>
+    <string name="empty_schedules">Графиков пока нет. Нажмите +, чтобы добавить график работы (например, 2/2 или 3/3).</string>
+    <string name="add_schedule">Добавить график</string>
+    <string name="title_new_schedule">Новый график</string>
+    <string name="title_edit_schedule">Редактировать график</string>
+    <string name="hint_schedule_name">Название (например, «Основная работа»)</string>
+    <string name="label_presets">Шаблон графика (рабочих / выходных)</string>
+    <string name="hint_work_days">Рабочих дней</string>
+    <string name="hint_off_days">Выходных дней</string>
+    <string name="label_anchor_date">Первый рабочий день цикла</string>
+    <string name="label_shift_start">Начало смены</string>
+    <string name="label_shift_end">Конец смены</string>
+    <string name="label_preview">Предпросмотр</string>
+    <string name="empty_tasks">На этот день задач нет</string>
+    <string name="widget_title_default">Задачи на сегодня</string>
+    <string name="widget_refresh">Обновить</string>
+</resources>

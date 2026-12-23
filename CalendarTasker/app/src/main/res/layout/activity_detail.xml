@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cal_bg"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/cal_card_bg"
+        app:navigationIcon="?attr/homeAsUpIndicator"
+        app:title="@string/title_task_details"
+        app:titleTextColor="@color/cal_text_primary" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/tvDetailTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/cal_text_primary"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvDetailStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvDetailDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:lineSpacingExtra="2dp"
+                android:textColor="@color/cal_text_primary"
+                android:textSize="15sp"
+                android:visibility="gone" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="16dp"
+                android:background="@color/cal_divider" />
+
+            <TextView
+                style="@style/DetailLabel"
+                android:text="@string/label_date" />
+
+            <TextView
+                android:id="@+id/tvDetailDate"
+                style="@style/DetailValue" />
+
+            <TextView
+                style="@style/DetailLabel"
+                android:text="Время" />
+
+            <TextView
+                android:id="@+id/tvDetailTime"
+                style="@style/DetailValue" />
+
+            <TextView
+                style="@style/DetailLabel"
+                android:text="Длительность" />
+
+            <TextView
+                android:id="@+id/tvDetailDuration"
+                style="@style/DetailValue" />
+
+            <TextView
+                style="@style/DetailLabel"
+                android:text="@string/label_reminder" />
+
+            <TextView
+                android:id="@+id/tvDetailReminder"
+                style="@style/DetailValue" />
+
+            <TextView
+                style="@style/DetailLabel"
+                android:text="@string/label_category" />
+
+            <TextView
+                android:id="@+id/tvDetailCategory"
+                style="@style/DetailValue" />
+
+            <TextView
+                style="@style/DetailLabel"
+                android:text="@string/label_priority" />
+
+            <TextView
+                android:id="@+id/tvDetailPriority"
+                style="@style/DetailValue"
+                android:textStyle="bold" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnToggleDone"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="Отметить выполненной" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnEdit"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/edit" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnDelete"
+                style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/delete"
+                android:textColor="@color/danger" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

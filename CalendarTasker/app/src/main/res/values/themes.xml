@@ -1,0 +1,39 @@
+<resources>
+    <style name="Theme.Calendar" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/cal_accent</item>
+        <item name="colorOnPrimary">@color/white</item>
+    </style>
+
+    <style name="WeekdayLabel">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/cal_text_secondary</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="FormLabel">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:textColor">@color/cal_text_primary</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <style name="DetailLabel">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">12dp</item>
+        <item name="android:textColor">@color/cal_text_secondary</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <style name="DetailValue">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/cal_text_primary</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+</resources>
